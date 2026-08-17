@@ -1,0 +1,9 @@
+# Genshin floating-ad bundle layer: adds the browser-roster row.
+#
+# The row's package declares `dsh.client`, so the client-modules node half
+# scans it, serves its `./client` bundle at /plugins/dsh-genshin-impact/client.js,
+# and injects it into the Web boot graph (window.__DSH_BOOT__). The same row is
+# also a host Loader row: its node half (`lib/index.js`) keeps the fiber live.
+- insert:
+    - id: genshin-ad
+      name: dsh-genshin-impact
